@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OrchestraAI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🤖 OrchestraAI</h2>
+
+    <ul>
+        <li>Dashboard</li>
+        <li>Workflows</li>
+        <li>Agents</li>
+        <li>Analytics</li>
+        <li>Settings</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <header>
+        <h1>Workflow Orchestration Dashboard</h1>
+        <button>Generate Workflow</button>
+    </header>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Active Agents</h3>
+            <p id="agents">18</p>
+        </div>
+
+        <div class="card">
+            <h3>Tasks Completed</h3>
+            <p id="tasks">1284</p>
+        </div>
+
+        <div class="card">
+            <h3>Efficiency Score</h3>
+            <p id="score">92%</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Workflows</h3>
+            <p id="workflow">245</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <div class="panel">
+            <h2>Workflow Discovery</h2>
+
+            <ul>
+                <li>✅ Slack Connected</li>
+                <li>✅ Jira Connected</li>
+                <li>✅ GitHub Connected</li>
+                <li>✅ PagerDuty Connected</li>
+            </ul>
+
+        </div>
+
+        <div class="panel">
+            <h2>Agent Planner</h2>
+
+            <button onclick="generatePlan()">
+                Create Plan
+            </button>
+
+            <ul id="planList"></ul>
+
+        </div>
+
+    </div>
+
+    <div class="activity">
+
+        <h2>Recent Activities</h2>
+
+        <div id="activityFeed">
+            <p>Workflow #102 Completed</p>
+            <p>Incident Resolved Automatically</p>
+            <p>New Deployment Pipeline Discovered</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
